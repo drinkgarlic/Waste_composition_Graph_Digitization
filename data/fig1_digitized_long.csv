@@ -1,0 +1,157 @@
+month_no,month,variable,value,unit,panel,axis,kind,x_px,y_px,quality,quality_name,value_per_px
+1,Jan,MC,80.3695,%,a,left,marker,189,393.638,0.841345,template match score (triangle 17x17 px),0.0814216
+2,Feb,MC,79.8515,%,a,left,marker,259,400,1,template match score (triangle 17x17 px),0.0814216
+3,Mar,MC,82.1326,%,a,left,marker,327,371.984,0.749133,template match score (triangle 17x17 px),0.0814216
+4,Apr,MC,81.3596,%,a,left,marker,397,381.478,0.871258,template match score (triangle 17x17 px),0.0814216
+5,May,MC,81.3652,%,a,left,marker,466,381.409,0.697768,template match score (triangle 17x17 px),0.0814216
+6,Jun,MC,81.1034,%,a,left,marker,536,384.625,0.76391,template match score (triangle 17x17 px),0.0814216
+7,Jul,MC,79.4633,%,a,left,marker,606,404.768,0.924635,template match score (triangle 17x17 px),0.0814216
+8,Aug,MC,76.5869,%,a,left,marker,676,440.095,0.93472,template match score (triangle 17x17 px),0.0814216
+9,Sep,MC,84.1614,%,a,left,marker,746,347.067,0.835166,template match score (triangle 17x17 px),0.0814216
+10,Oct,MC,80.9904,%,a,left,marker,815,386.013,0.743776,template match score (triangle 17x17 px),0.0814216
+11,Nov,MC,78.3304,%,a,left,marker,885,418.682,0.866435,template match score (triangle 17x17 px),0.0814216
+12,Dec,MC,79.2292,%,a,left,marker,955,407.643,0.824988,template match score (triangle 17x17 px),0.0814216
+1,Jan,TS,206.732,g/L,a,right,bar,178.5,305.354,1.76476,"bar edge, area: spread over 3 columns (px)",0.61098
+2,Feb,TS,215.128,g/L,a,right,bar,248.5,291.613,0.800605,"bar edge, area: spread over 3 columns (px)",0.61098
+3,Mar,TS,222.038,g/L,a,right,bar,317,280.304,0.368838,"bar edge, area: spread over 8 columns (px)",0.61098
+4,Apr,TS,183.269,g/L,a,right,bar,387,343.757,0.774522,"bar edge, area: spread over 3 columns (px)",0.61098
+5,May,TS,177.715,g/L,a,right,bar,456.5,352.847,0.3225,"bar edge, area: spread over 6 columns (px)",0.61098
+6,Jun,TS,183.433,g/L,a,right,bar,526,343.488,0.438279,"bar edge, area: spread over 5 columns (px)",0.61098
+7,Jul,TS,265.23,g/L,a,right,bar,596,209.61,1.04831,"bar edge, area: spread over 4 columns (px)",0.61098
+8,Aug,TS,192.692,g/L,a,right,bar,665.5,328.334,0.899322,"bar edge, area: spread over 3 columns (px)",0.61098
+9,Sep,TS,126.811,g/L,a,right,bar,735.5,436.163,0.726679,"bar edge, area: spread over 15 columns (px)",0.61098
+10,Oct,TS,167.376,g/L,a,right,bar,805,369.769,0.447115,"bar edge, area: spread over 9 columns (px)",0.61098
+11,Nov,TS,209.77,g/L,a,right,bar,874.5,300.382,0.390605,"bar edge, area: spread over 4 columns (px)",0.61098
+12,Dec,TS,214.536,g/L,a,right,bar,944.5,292.581,0.360385,"bar edge, area: spread over 6 columns (px)",0.61098
+1,Jan,VS,187.151,g/L,a,right,bar,199,337.402,0.621365,"bar edge, area: spread over 3 columns (px)",0.61098
+2,Feb,VS,192.689,g/L,a,right,bar,268.5,328.338,0.655947,"bar edge, area: spread over 3 columns (px)",0.61098
+3,Mar,VS,204.189,g/L,a,right,bar,337.5,309.516,0.275449,"bar edge, area: spread over 5 columns (px)",0.61098
+4,Apr,VS,153.868,g/L,a,right,bar,407.5,391.877,0.913778,"bar edge, area: spread over 4 columns (px)",0.61098
+5,May,VS,154.192,g/L,a,right,bar,477,391.347,0.102144,"bar edge, area: spread over 4 columns (px)",0.61098
+6,Jun,VS,162.678,g/L,a,right,bar,546,377.459,0.00164771,"bar edge, area: spread over 2 columns (px)",0.61098
+7,Jul,VS,251.856,g/L,a,right,bar,615.5,231.5,,"bar edge, cap-covered: spread over 0 columns (px)",0.61098
+8,Aug,VS,164.423,g/L,a,right,bar,685.5,374.602,0.58838,"bar edge, area: spread over 3 columns (px)",0.61098
+9,Sep,VS,119.302,g/L,a,right,bar,755,448.452,0.361635,"bar edge, area: spread over 7 columns (px)",0.61098
+10,Oct,VS,153.204,g/L,a,right,bar,824.5,392.965,0.129893,"bar edge, area: spread over 4 columns (px)",0.61098
+11,Nov,VS,186.334,g/L,a,right,bar,894.5,338.74,0.171301,"bar edge, area: spread over 3 columns (px)",0.61098
+12,Dec,VS,197.569,g/L,a,right,bar,964.5,320.351,0.156757,"bar edge, area: spread over 3 columns (px)",0.61098
+1,Jan,SCOD,89.5961,g/L,b,left,marker,1326.5,545.976,0.729038,template match score (diamond 17x16 px),0.916379
+2,Feb,SCOD,95.0725,g/L,b,left,marker,1395.5,540,1,template match score (diamond 17x16 px),0.916379
+3,Mar,SCOD,95.0864,g/L,b,left,marker,1465.5,539.985,0.860666,template match score (diamond 17x16 px),0.916379
+4,Apr,SCOD,100.777,g/L,b,left,marker,1535.5,533.775,0.916667,template match score (diamond 17x16 px),0.916379
+5,May,SCOD,96.6653,g/L,b,left,marker,1605.5,538.262,0.730988,template match score (diamond 17x16 px),0.916379
+6,Jun,SCOD,191.598,g/L,b,left,marker,1674.5,434.667,0.750517,template match score (diamond 17x16 px),0.916379
+7,Jul,SCOD,197.217,g/L,b,left,marker,1744.5,428.534,0.872494,template match score (diamond 17x16 px),0.916379
+8,Aug,SCOD,180.171,g/L,b,left,marker,1814.5,447.136,0.93193,template match score (diamond 17x16 px),0.916379
+9,Sep,SCOD,109.894,g/L,b,left,marker,1884.5,523.826,0.645806,template match score (diamond 17x16 px),0.916379
+10,Oct,SCOD,167.423,g/L,b,left,marker,1953.5,461.047,0.739439,template match score (diamond 17x16 px),0.916379
+11,Nov,SCOD,92.3234,g/L,b,left,marker,2023.5,543,0.695058,template match score (diamond 17x16 px),0.916379
+12,Dec,SCOD,127.803,g/L,b,left,marker,2093.5,504.283,0.7542,template match score (diamond 17x16 px),0.916379
+1,Jan,COD,316.154,g/L,b,left,bar,1326.5,298.744,0.222309,"bar edge, area: spread over 8 columns (px)",0.916379
+2,Feb,COD,382.706,g/L,b,left,bar,1395.5,226.12,0.503814,"bar edge, area: spread over 11 columns (px)",0.916379
+3,Mar,COD,266.555,g/L,b,left,bar,1465,352.87,0.223969,"bar edge, area: spread over 10 columns (px)",0.916379
+4,Apr,COD,320.393,g/L,b,left,bar,1535,294.118,0.430531,"bar edge, area: spread over 9 columns (px)",0.916379
+5,May,COD,317.527,g/L,b,left,bar,1604.5,297.247,0.28978,"bar edge, area: spread over 9 columns (px)",0.916379
+6,Jun,COD,243.966,g/L,b,left,bar,1674.5,377.52,0.194265,"bar edge, area: spread over 11 columns (px)",0.916379
+7,Jul,COD,318.951,g/L,b,left,bar,1743.5,295.692,0.226742,"bar edge, area: spread over 9 columns (px)",0.916379
+8,Aug,COD,219.856,g/L,b,left,bar,1813.5,403.83,0.348815,"bar edge, area: spread over 8 columns (px)",0.916379
+9,Sep,COD,147.65,g/L,b,left,bar,1883.5,482.625,0.203577,"bar edge, area: spread over 10 columns (px)",0.916379
+10,Oct,COD,218.567,g/L,b,left,bar,1952.5,405.236,0.34781,"bar edge, area: spread over 9 columns (px)",0.916379
+11,Nov,COD,313.288,g/L,b,left,bar,2022.5,301.872,0.15661,"bar edge, area: spread over 9 columns (px)",0.916379
+12,Dec,COD,308.984,g/L,b,left,bar,2093,306.569,0.130212,"bar edge, area: spread over 8 columns (px)",0.916379
+1,Jan,CN,28.7238,g COD/g TKN,c,right,marker,188,1126,1,template match score (diamond 17x17 px),0.122033
+2,Feb,CN,28.726,g COD/g TKN,c,right,marker,258,1125.98,0.988889,template match score (diamond 17x17 px),0.122033
+3,Mar,CN,28.5666,g COD/g TKN,c,right,marker,326,1127.29,0.871522,template match score (diamond 17x17 px),0.122033
+4,Apr,CN,20.2322,g COD/g TKN,c,right,marker,396,1195.58,0.632456,template match score (diamond 17x17 px),0.122033
+5,May,CN,24.0131,g COD/g TKN,c,right,marker,466,1164.6,0.628048,template match score (diamond 17x17 px),0.122033
+6,Jun,CN,38.7318,g COD/g TKN,c,right,marker,536,1043.99,0.944444,template match score (diamond 17x17 px),0.122033
+7,Jul,CN,38.5718,g COD/g TKN,c,right,marker,606,1045.3,0.882695,template match score (diamond 17x17 px),0.122033
+8,Aug,CN,21.5577,g COD/g TKN,c,right,marker,676,1184.72,0.831513,template match score (diamond 17x17 px),0.122033
+9,Sep,CN,23.4684,g COD/g TKN,c,right,marker,746,1169.07,0.945112,template match score (diamond 17x17 px),0.122033
+10,Oct,CN,35.7249,g COD/g TKN,c,right,marker,814,1068.63,0.863504,template match score (diamond 17x17 px),0.122033
+11,Nov,CN,38.3618,g COD/g TKN,c,right,marker,884,1047.02,0.955556,template match score (diamond 17x17 px),0.122033
+12,Dec,CN,32.1358,g COD/g TKN,c,right,marker,954,1098.04,0.967091,template match score (diamond 17x17 px),0.122033
+1,Jan,Carbohydrate,26.8004,% VS,c,left,bar,172,1229.48,0.154415,"bar edge, area: spread over 15 columns (px)",0.203527
+2,Feb,Carbohydrate,15.4624,% VS,c,left,bar,241.5,1285.18,0.146116,"bar edge, area: spread over 14 columns (px)",0.203527
+3,Mar,Carbohydrate,40.6441,% VS,c,left,bar,311.5,1161.46,0.257226,"bar edge, area: spread over 13 columns (px)",0.203527
+4,Apr,Carbohydrate,22.0957,% VS,c,left,bar,381.5,1252.59,0.328039,"bar edge, area: spread over 14 columns (px)",0.203527
+5,May,Carbohydrate,30.2588,% VS,c,left,bar,451,1212.48,0.157537,"bar edge, area: spread over 13 columns (px)",0.203527
+6,Jun,Carbohydrate,57.6339,% VS,c,left,bar,521,1077.98,0.267396,"bar edge, area: spread over 14 columns (px)",0.203527
+7,Jul,Carbohydrate,57.6384,% VS,c,left,bar,590.5,1077.96,0.228246,"bar edge, area: spread over 14 columns (px)",0.203527
+8,Aug,Carbohydrate,28.0509,% VS,c,left,bar,660,1223.33,0.0767283,"bar edge, area: spread over 15 columns (px)",0.203527
+9,Sep,Carbohydrate,51.9747,% VS,c,left,bar,729.5,1105.79,0.154751,"bar edge, area: spread over 13 columns (px)",0.203527
+10,Oct,Carbohydrate,55.409,% VS,c,left,bar,799,1088.91,0.240582,"bar edge, area: spread over 13 columns (px)",0.203527
+11,Nov,Carbohydrate,47.5512,% VS,c,left,bar,868.5,1127.52,0.256198,"bar edge, area: spread over 14 columns (px)",0.203527
+12,Dec,Carbohydrate,35.6034,% VS,c,left,bar,939,1186.22,0.141374,"bar edge, area: spread over 13 columns (px)",0.203527
+1,Jan,Protein,35.3007,% VS,c,left,bar,188,1187.71,0.0980193,"bar edge, area: spread over 13 columns (px)",0.203527
+2,Feb,Protein,40.9642,% VS,c,left,bar,257,1159.88,0.0836274,"bar edge, area: spread over 13 columns (px)",0.203527
+3,Mar,Protein,28.0599,% VS,c,left,bar,326.5,1223.29,0.202496,"bar edge, area: spread over 13 columns (px)",0.203527
+4,Apr,Protein,61.0818,% VS,c,left,bar,396,1061.04,0.0571755,"bar edge, area: spread over 13 columns (px)",0.203527
+5,May,Protein,51.647,% VS,c,left,bar,466,1107.4,0.0987381,"bar edge, area: spread over 12 columns (px)",0.203527
+6,Jun,Protein,22.1005,% VS,c,left,bar,536,1252.57,0.182872,"bar edge, area: spread over 13 columns (px)",0.203527
+7,Jul,Protein,19.2361,% VS,c,left,bar,606,1266.64,0.310215,"bar edge, area: spread over 13 columns (px)",0.203527
+8,Aug,Protein,35.7507,% VS,c,left,bar,676,1185.5,11.5,"bar edge, hidden by marker (value = marker centre, +- half marker height): spread over 0 columns (px)",0.203527
+9,Sep,Protein,33.3891,% VS,c,left,bar,745,1197.1,0.180519,"bar edge, area: spread over 14 columns (px)",0.203527
+10,Oct,Protein,23.0281,% VS,c,left,bar,814,1248.01,0.197003,"bar edge, area: spread over 13 columns (px)",0.203527
+11,Nov,Protein,25.5287,% VS,c,left,bar,884,1235.72,0.0922693,"bar edge, area: spread over 13 columns (px)",0.203527
+12,Dec,Protein,36.5503,% VS,c,left,bar,954,1181.57,0.0649415,"bar edge, area: spread over 13 columns (px)",0.203527
+1,Jan,Lipid,10.8041,% VS,c,left,bar,202.5,1308.07,0.131579,"bar edge, area: spread over 14 columns (px)",0.203527
+2,Feb,Lipid,19.2458,% VS,c,left,bar,272.5,1266.59,0.255422,"bar edge, area: spread over 14 columns (px)",0.203527
+3,Mar,Lipid,14.5165,% VS,c,left,bar,341.5,1289.83,0.531427,"bar edge, area: spread over 16 columns (px)",0.203527
+4,Apr,Lipid,13.2974,% VS,c,left,bar,411.5,1295.82,0.386402,"bar edge, area: spread over 16 columns (px)",0.203527
+5,May,Lipid,18.9464,% VS,c,left,bar,481,1268.07,0.18561,"bar edge, area: spread over 14 columns (px)",0.203527
+6,Jun,Lipid,12.6588,% VS,c,left,bar,550.5,1298.96,0.247368,"bar edge, area: spread over 14 columns (px)",0.203527
+7,Jul,Lipid,21.7738,% VS,c,left,bar,620.5,1254.17,0.154638,"bar edge, area: spread over 13 columns (px)",0.203527
+8,Aug,Lipid,12.0308,% VS,c,left,bar,690.5,1302.04,0.382284,"bar edge, area: spread over 14 columns (px)",0.203527
+9,Sep,Lipid,14.8575,% VS,c,left,bar,760.5,1288.16,0.284211,"bar edge, area: spread over 14 columns (px)",0.203527
+10,Oct,Lipid,13.3065,% VS,c,left,bar,829.5,1295.78,0.136152,"bar edge, area: spread over 16 columns (px)",0.203527
+11,Nov,Lipid,10.1578,% VS,c,left,bar,899.5,1311.25,0.182902,"bar edge, area: spread over 16 columns (px)",0.203527
+12,Dec,Lipid,14.5245,% VS,c,left,bar,968.5,1289.79,0.366091,"bar edge, area: spread over 14 columns (px)",0.203527
+1,Jan,GHV,0.945426,kcal/g wet FW,d,left,marker,1328.5,1070.28,0.739742,template match score (square 18x18 px),0.00325667
+2,Feb,GHV,1.09125,kcal/g wet FW,d,left,marker,1398.5,1025.5,1,template match score (square 18x18 px),0.00325667
+3,Mar,GHV,0.778941,kcal/g wet FW,d,left,marker,1468.5,1121.4,0.770803,template match score (square 18x18 px),0.00325667
+4,Apr,GHV,0.88538,kcal/g wet FW,d,left,marker,1538.5,1088.71,0.873626,template match score (square 18x18 px),0.00325667
+5,May,GHV,0.950426,kcal/g wet FW,d,left,marker,1607.5,1068.74,0.757379,template match score (square 18x18 px),0.00325667
+6,Jun,GHV,0.915348,kcal/g wet FW,d,left,marker,1676.5,1079.51,0.802691,template match score (square 18x18 px),0.00325667
+7,Jul,GHV,1.19695,kcal/g wet FW,d,left,marker,1746.5,993.044,0.838742,template match score (square 18x18 px),0.00325667
+8,Aug,GHV,1.14137,kcal/g wet FW,d,left,marker,1816.5,1010.11,0.833678,template match score (square 18x18 px),0.00325667
+9,Sep,GHV,0.798691,kcal/g wet FW,d,left,marker,1885.5,1115.33,0.783318,template match score (square 18x18 px),0.00325667
+10,Oct,GHV,0.951086,kcal/g wet FW,d,left,marker,1955.5,1068.54,0.814642,template match score (square 18x18 px),0.00325667
+11,Nov,GHV,1.01532,kcal/g wet FW,d,left,marker,2024.5,1048.81,0.761047,template match score (square 18x18 px),0.00325667
+12,Dec,GHV,1.05192,kcal/g wet FW,d,left,marker,2093.5,1037.58,0.869663,template match score (square 18x18 px),0.00325667
+1,Jan,pH,5.2823,-,e,left,marker,189,1703.68,0.768849,template match score (circle 18x17 px),0.00609756
+2,Feb,pH,5.46021,-,e,left,marker,259,1674.5,1,template match score (circle 18x17 px),0.00609756
+3,Mar,pH,4.99756,-,e,left,marker,327,1750.38,0.685522,template match score (circle 18x17 px),0.00609756
+4,Apr,pH,4.94098,-,e,left,marker,397,1759.65,0.914808,template match score (circle 18x17 px),0.00609756
+5,May,pH,4.66779,-,e,left,marker,467,1804.46,0.789078,template match score (circle 18x17 px),0.00609756
+6,Jun,pH,4.45081,-,e,left,marker,537,1840.04,0.750507,template match score (circle 18x17 px),0.00609756
+7,Jul,pH,4.24316,-,e,left,marker,607,1874.1,0.844815,template match score (circle 18x17 px),0.00609756
+8,Aug,pH,4.19673,-,e,left,marker,676,1881.71,0.851861,template match score (circle 18x17 px),0.00609756
+9,Sep,pH,4.64897,-,e,left,marker,746,1807.54,0.713411,template match score (circle 18x17 px),0.00609756
+10,Oct,pH,4.94143,-,e,left,marker,815,1759.58,0.699503,template match score (circle 18x17 px),0.00609756
+11,Nov,pH,4.63852,-,e,left,marker,885,1809.26,0.786334,template match score (circle 18x17 px),0.00609756
+12,Dec,pH,5.08299,-,e,left,marker,954,1736.36,0.720475,template match score (circle 18x17 px),0.00609756
+1,Jan,TAN,0.465827,g/L,f,right,marker,1330,1848.98,0.738654,template match score (cross 15x15 px),0.00203409
+2,Feb,TAN,0.667172,g/L,f,right,marker,1400,1750,1,template match score (cross 15x15 px),0.00203409
+3,Mar,TAN,0.472051,g/L,f,right,marker,1470,1845.92,0.930295,template match score (cross 15x15 px),0.00203409
+4,Apr,TAN,0.799264,g/L,f,right,marker,1540,1685.06,0.935689,template match score (cross 15x15 px),0.00203409
+5,May,TAN,0.657493,g/L,f,right,marker,1608,1754.76,0.86392,template match score (cross 15x15 px),0.00203409
+6,Jun,TAN,0.69194,g/L,f,right,marker,1678,1737.82,0.899424,template match score (cross 15x15 px),0.00203409
+7,Jul,TAN,0.459832,g/L,f,right,marker,1748,1851.93,0.915929,template match score (cross 15x15 px),0.00203409
+8,Aug,TAN,0.683199,g/L,f,right,marker,1818,1742.12,0.875755,template match score (cross 15x15 px),0.00203409
+9,Sep,TAN,0.333498,g/L,f,right,marker,1887,1914.04,0.923093,template match score (cross 15x15 px),0.00203409
+10,Oct,TAN,0.534956,g/L,f,right,marker,1957,1815,0.933762,template match score (cross 15x15 px),0.00203409
+11,Nov,TAN,0.500422,g/L,f,right,marker,2027,1831.98,0.964354,template match score (cross 15x15 px),0.00203409
+12,Dec,TAN,0.324209,g/L,f,right,marker,2097,1918.61,0.865512,template match score (cross 15x15 px),0.00203409
+1,Jan,TVFAs,6.14192,g/L,f,left,bar,1329.5,1776.12,0.184934,"bar edge, area: spread over 10 columns (px)",0.0203405
+2,Feb,TVFAs,3.43468,g/L,f,left,bar,1399.5,1909.21,1.096,"bar edge, area: spread over 12 columns (px)",0.0203405
+3,Mar,TVFAs,3.43537,g/L,f,left,bar,1469.5,1909.18,0.310978,"bar edge, area: spread over 13 columns (px)",0.0203405
+4,Apr,TVFAs,1.89233,g/L,f,left,bar,1539,1985.04,0.928675,"bar edge, area: spread over 14 columns (px)",0.0203405
+5,May,TVFAs,2.3324,g/L,f,left,bar,1608,1963.41,0.148091,"bar edge, area: spread over 12 columns (px)",0.0203405
+6,Jun,TVFAs,3.34077,g/L,f,left,bar,1678,1913.83,0.199483,"bar edge, area: spread over 12 columns (px)",0.0203405
+7,Jul,TVFAs,2.36351,g/L,f,left,bar,1748,1961.88,0.662833,"bar edge, area: spread over 10 columns (px)",0.0203405
+8,Aug,TVFAs,4.94668,g/L,f,left,bar,1817.5,1834.88,0.98729,"bar edge, area: spread over 15 columns (px)",0.0203405
+9,Sep,TVFAs,1.92496,g/L,f,left,bar,1886.5,1983.44,0.0669421,"bar edge, area: spread over 13 columns (px)",0.0203405
+10,Oct,TVFAs,3.34135,g/L,f,left,bar,1956.5,1913.8,0.134364,"bar edge, area: spread over 12 columns (px)",0.0203405
+11,Nov,TVFAs,3.90639,g/L,f,left,bar,2026.5,1886.02,0.127085,"bar edge, area: spread over 10 columns (px)",0.0203405
+12,Dec,TVFAs,5.95312,g/L,f,left,bar,2096,1785.4,0.148648,"bar edge, area: spread over 11 columns (px)",0.0203405

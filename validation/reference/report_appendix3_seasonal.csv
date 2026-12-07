@@ -1,0 +1,16 @@
+# Final research report 「바이오가스 제조공정 안전관리 방안(음식물 폐기물 처리 공정 중심)」 (2026), Appendix III, <표 부록Ⅲ-2> 「계절별 평균 성상 비교」, Pohang rows
+# season: winter Nov-Feb, spring Mar-May, summer Jun-Aug, fall Sep-Oct (as in the report table caption)
+variable,winter,spring,summer,fall
+TS_g_per_L,209.9,192.9,212.3,145.9
+VS_g_per_L,189.0,169.4,190.0,134.8
+VS_TS_pct,90.1,87.5,88.7,92.6
+COD_g_per_L,328.5,299.6,259.3,181.2
+SCOD_g_per_L,101.0,97.2,189.7,138.7
+SCOD_COD_pct,31.1,32.6,74.6,76.3
+COD_VS_g_per_g,1.74,1.82,1.38,1.33
+pH,5.12,4.87,4.30,4.79
+TAN_g_per_L,0.49,0.64,0.61,0.43
+Carbohydrate_pct_VS,31.4,30.9,47.8,53.6
+Protein_pct_VS,34.5,46.8,25.7,28.2
+Lipid_pct_VS,13.7,15.6,15.4,14.0
+BMP_VS_mLCH4_per_gVS,455,534,343,314

@@ -1,0 +1,67 @@
+id,variable,months,kind,value,low,high,unit,source,quote_ko,used_in_check,note
+T1-01,pH,all,sample_mean,4.82,,,-,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-02,MC,all,sample_mean,80.68,,,%,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-03,TS,all,sample_mean,193.73,,,g/L,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-04,VS,all,sample_mean,174.48,,,g/L,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-05,COD,all,sample_mean,275.48,,,g/L,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-06,SCOD,all,sample_mean,125.66,,,g/L,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-07,TVFAs,all,sample_mean,3.67,,,g/L,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-08,Carbohydrate,all,sample_mean,41.87,,,% VS,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-09,Protein,all,sample_mean,33.59,,,% VS,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-10,Lipid,all,sample_mean,14.34,,,% VS,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-11,CN,all,sample_mean,30.4,,,g COD/g TKN,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+T1-12,GHV,all,sample_mean,0.96,,,kcal/g wet FW,"Table 1 (p.271), n = 20 samples",Mean (Table 1),yes,
+S-01,MC,Sep,value,84.14,,,%,p.271 §III.1.2,MC의 경우 9월에 가장 높은 84.14%를 보였으며,yes,
+S-02,MC,Nov,value,78.38,,,%,p.271 §III.1.2,11월부터 이듬해 6월까지 78.38%에서 81.23%까지 증가한 후,yes,start of the Nov-Jun rise
+S-03,MC,Jun,value,81.23,,,%,p.271 §III.1.2,11월부터 이듬해 6월까지 78.38%에서 81.23%까지 증가한 후,yes,end of the Nov-Jun rise
+S-04,MC,Aug,value,76.66,,,%,p.271 §III.1.2,여름인 6 ~ 8월에 76.66%로 감소 후,yes,read as the August value (end of the decrease)
+S-05,Carbohydrate,Jan,value,26.82,,,% VS,p.272 §III.1.2,1월부터 6월까지 약 26.82%에서 57.67%로 상승,yes,
+S-06,Carbohydrate,Jun;Jul,range,,57.54,57.67,% VS,p.272 §III.1.2,6 ~ 7월 ... 탄수화물의 농도가 57.54 ~ 57.67%,yes,
+S-07,Carbohydrate,Jul;Sep;Oct;Nov,range,,47.63,57.67,% VS,p.272 §III.1.2,"8월의 일시적 감소를 제외하고, 7 ~ 11월까지 47.63 ~ 57.67% 범위를 유지",yes,
+S-08,Carbohydrate,Feb,value,15.57,,,% VS,p.272 §III.1.2,겨울(~ 2월)까지 다시 15.57%까지 감소,yes,
+S-09,Protein,Apr,value,61.12,,,% VS,p.272 §III.1.2,"4, 5월에 각각 높은 값 61.12%, 51.49%",yes,
+S-10,Protein,May,value,51.49,,,% VS,p.272 §III.1.2,"4, 5월에 각각 높은 값 61.12%, 51.49%",yes,
+S-11,Protein,Jan;Feb;Mar;Jun;Jul;Aug;Sep;Oct;Nov;Dec,range,,19.37,40.86,% VS,p.272 §III.1.2,이후 기간에서는 19.37~40.86% 의 범위,yes,
+S-12,Lipid,Feb,value,19.28,,,% VS,p.273 §III.1.2,"2, 5, 7월 ... 19.28, 18.96, 21.87%",yes,
+S-13,Lipid,May,value,18.96,,,% VS,p.273 §III.1.2,"2, 5, 7월 ... 19.28, 18.96, 21.87%",yes,
+S-14,Lipid,Jul,value,21.87,,,% VS,p.273 §III.1.2,"2, 5, 7월 ... 19.28, 18.96, 21.87%",yes,
+S-15,Lipid,Nov,value,10.1,,,% VS,p.273 §III.1.2,11월에서 최솟값인 10.10%,yes,
+S-16,CN,Jun;Jul;Oct;Nov;Dec,range,,32.17,38.66,g COD/g TKN,p.273 §III.1.2,"6, 7, 10, 11, 12월의 경우 최댓값 범위를 초과하는 32.17 ~ 38.66",yes,
+S-17,CN,Jan;Feb;Mar;Apr;May;Aug;Sep,range,,10,30,g COD/g TKN,p.273 §III.1.2,"C/N범위를 10 ~ 30 ... 6, 7, 10, 11, 12월의 경우 최댓값 범위를 초과",yes,the other months stay within 10-30
+S-18,pH,Jul,value,4.25,,,-,p.273 §III.1.2,"7 ~ 8월에서 최젓값인 4.25, 4.20",yes,
+S-19,pH,Aug,value,4.2,,,-,p.273 §III.1.2,"7 ~ 8월에서 최젓값인 4.25, 4.20",yes,
+M-01,TS,Jan;Feb;Nov;Dec,sample_mean,211.68,,,g/L,p.271 §III.1.2,"겨울철 TS, VS농도는 각각 평균 211.68, 190.96 g/L",yes,
+M-02,VS,Jan;Feb;Nov;Dec,sample_mean,190.96,,,g/L,p.271 §III.1.2,"겨울철 TS, VS농도는 각각 평균 211.68, 190.96 g/L",yes,
+M-03,TS,Sep;Oct,sample_mean,147.08,,,g/L,p.271 §III.1.2,"가을철 TS, VS 농도는 각각 147.08, 135.99 g/L",yes,
+M-04,VS,Sep;Oct,sample_mean,135.99,,,g/L,p.271 §III.1.2,"가을철 TS, VS 농도는 각각 147.08, 135.99 g/L",yes,
+M-05,SCOD,Sep;Oct;Nov;Dec;Jan;Feb;Mar;Apr;May,sample_mean,108.31,,,g/L,p.272 §III.1.2,가을 ~ 이듬해 봄(9월 ~ 5월)까지 108.31 ± 25.31 g/L,yes,
+M-06,SCOD,Jun;Jul;Aug,sample_mean,189.43,,,g/L,p.272 §III.1.2,여름철 3개월 평균은 189.43 ± 8.88 g/L,yes,
+M-07,pH,Jan;Feb;Nov;Dec,sample_mean,5.06,,,-,p.273 §III.1.2,pH는 겨울이 평균 5.06으로 가장 높았으며,yes,
+M-08,TAN,Jan;Feb;Nov;Dec,sample_mean,0.47,,,g/L,p.273 §III.1.2,"TAN의 증가(겨울평균: 0.47 g/L, 여름평균: 0.56 g/L)",yes,
+M-09,TAN,Jun;Jul;Aug,sample_mean,0.56,,,g/L,p.273 §III.1.2,"TAN의 증가(겨울평균: 0.47 g/L, 여름평균: 0.56 g/L)",yes,
+M-10,COD,May;Jun;Jul;Aug;Sep;Oct,sample_mean,229.86,,,g/L,p.274 §III.1.2,"CL.1과 CL.2의 평균 COD는 각각 229.86, 318.10 g/L",yes,CL.1 = May-Oct (Sep included)
+M-11,COD,Nov;Dec;Jan;Feb;Mar;Apr,sample_mean,318.1,,,g/L,p.274 §III.1.2,"CL.1과 CL.2의 평균 COD는 각각 229.86, 318.10 g/L",yes,CL.2 = Nov-Apr
+M-12,SCOD,May;Jun;Jul;Aug;Sep;Oct,sample_mean,170.06,,,g/L,p.274 §III.1.2,"SCOD의 경우 연평균 값 대비 CL.1는 135.33%, CL.2는 80.07%",yes,135.33 % x 125.66 g/L (Table 1)
+M-13,SCOD,Nov;Dec;Jan;Feb;Mar;Apr,sample_mean,100.62,,,g/L,p.274 §III.1.2,"SCOD의 경우 연평균 값 대비 CL.1는 135.33%, CL.2는 80.07%",yes,80.07 % x 125.66 g/L (Table 1)
+M-14,Carbohydrate,May;Jun;Jul;Aug;Sep;Oct,sample_mean,50.08,,,% VS,p.274 §III.1.2,"CL.1 평균 유기물 조성은 탄, 단, 지 각각 50.08, 26.76, 14.91%",yes,
+M-15,Carbohydrate,Nov;Dec;Jan;Feb;Mar;Apr,sample_mean,31.39,,,% VS,p.274 §III.1.2,"CL.2 평균은 탄, 단, 지, 각각 31.39, 37.93, 13.74%",yes,
+M-16,Protein,May;Jun;Jul;Aug;Sep;Oct,sample_mean,26.76,,,% VS,p.274 §III.1.2,"CL.1 평균 유기물 조성은 탄, 단, 지 각각 50.08, 26.76, 14.91%",yes,
+M-17,Protein,Nov;Dec;Jan;Feb;Mar;Apr,sample_mean,37.93,,,% VS,p.274 §III.1.2,"CL.2 평균은 탄, 단, 지, 각각 31.39, 37.93, 13.74%",yes,
+M-18,Lipid,May;Jun;Jul;Aug;Sep;Oct,sample_mean,14.91,,,% VS,p.274 §III.1.2,"CL.1 평균 유기물 조성은 탄, 단, 지 각각 50.08, 26.76, 14.91%",yes,
+M-19,Lipid,Nov;Dec;Jan;Feb;Mar;Apr,sample_mean,13.74,,,% VS,p.274 §III.1.2,"CL.2 평균은 탄, 단, 지, 각각 31.39, 37.93, 13.74%",yes,
+R-01,SCOD/COD,Jun;Jul;Aug,ratio_range,,61.9,81.9,%,p.272 §III.1.2,SCOD/COD비율은 여름철 61.9 ~ 81.9%,yes,
+R-02,SCOD/COD,Sep;Oct,ratio_range,,74.1,76.7,%,p.272 §III.1.2,가을철 74.1 ~ 76.7%,yes,
+R-03,SCOD/COD,Nov;Dec;Jan;Feb;Mar;Apr;May,ratio_range,,24.8,41.5,%,p.272 §III.1.2,겨울 ~ 봄 24.8 ~ 41.5%,yes,
+Q-01,TVFAs,Jan;Feb;Nov;Dec>Jun;Jul;Aug,greater,,,,g/L,p.273 §III.1.2,"여름철 TVFAs의 축적은 확인되지 않았으며, 오히려 pH가 높은 겨울철에 더 높은 경향",yes,
+T2-01,BMP_COD_mLCH4_per_gCOD,Table 2 months,table_mean,259.97,,,,Table 2 (p.275) Avg.,Avg.,yes,
+T2-02,BMP_COD_mLCH4_per_gCOD,Table 2 months,table_std,12.96,,,,Table 2 (p.275) Stdev.,Stdev.,yes,
+T2-03,BMP_VS_mLCH4_per_gVS,Table 2 months,table_mean,433.21,,,,Table 2 (p.275) Avg.,Avg.,yes,
+T2-04,BMP_VS_mLCH4_per_gVS,Table 2 months,table_std,94.99,,,,Table 2 (p.275) Stdev.,Stdev.,yes,
+T2-05,Rm_mLCH4_per_gCOD_per_d,Table 2 months,table_mean,79.64,,,,Table 2 (p.275) Avg.,Avg.,yes,
+T2-06,Rm_mLCH4_per_gCOD_per_d,Table 2 months,table_std,20.75,,,,Table 2 (p.275) Stdev.,Stdev.,yes,
+X-01,Carbohydrate,Jun,value,71.76,,,% VS,p.274-275 §III.2.1,6월에는 71.76%를 보였는데,no,BMP sample of June; Fig. 1 monthly mean is about 57.6 and the same section gives 57.54-57.67 for Jun-Jul
+X-02,SCOD/COD,Jan,value,4.56,,,%,p.274-275 §III.2.1,1월의 경우 SCOD/COD 비율이 4.56%로 평균 44.68%대비,no,BMP sample of January; Fig. 1 monthly means give about 28 %
+X-03,SCOD/COD,Dec,value,53.55,,,%,p.274-275 §III.2.1,12월의 경우 ... SCOD/COD 비율은 53.55%,no,BMP sample of December
+X-04,Carbohydrate,Dec,value,29.32,,,% VS,p.274-275 §III.2.1,탄수화물(29.32%)보다 높은 단백질 비율(37.09%),no,BMP sample of December
+X-05,Protein,Dec,value,37.09,,,% VS,p.274-275 §III.2.1,탄수화물(29.32%)보다 높은 단백질 비율(37.09%),no,BMP sample of December
+X-06,BMP_VS_mLCH4_per_gVS,Sep,value,349.74,,,,p.274-275 §III.2.1,9월에 최솟값 349.74 mL/g VS,no,Table 2 gives 349.74 for Aug and 313.88 for Sep; text and table disagree

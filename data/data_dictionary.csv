@@ -1,0 +1,24 @@
+column,unit,description,source,basis,resolution_per_px
+month,-,calendar month of sampling,,,
+month_no,-,1-12,,,
+sampled,YYYY-MM,year and month of sampling (Nov 2020 - Oct 2021),p.269,,
+season,-,season as drawn on top of Fig. 1,Fig. 1,,
+n_samples,-,samples behind the monthly mean (20 in total),p.269,,
+TS_g_per_L,g/L,"total solids, monthly mean","Fig. 1(a) bar, right axis",raw food waste as collected (before pre-treatment),0.611 g/L
+VS_g_per_L,g/L,"volatile solids, monthly mean","Fig. 1(a) bar, right axis",raw food waste as collected (before pre-treatment),0.611 g/L
+MC_pct_wet,"% (w/w, wet)","moisture content, monthly mean","Fig. 1(a) marker, left axis",raw food waste as collected (before pre-treatment),"0.08142 % (w/w, wet)"
+COD_g_per_L,g/L,"chemical oxygen demand, monthly mean","Fig. 1(b) bar, left axis",raw food waste as collected (before pre-treatment),0.9164 g/L
+SCOD_g_per_L,g/L,"soluble COD, monthly mean","Fig. 1(b) marker, left axis",raw food waste as collected (before pre-treatment),0.9164 g/L
+Carbohydrate_pct_VS,"% (w/w, VS)","carbohydrate content, monthly mean","Fig. 1(c) bar, left axis",raw food waste as collected (before pre-treatment),"0.2035 % (w/w, VS)"
+Protein_pct_VS,"% (w/w, VS)","protein content, monthly mean","Fig. 1(c) bar, left axis",raw food waste as collected (before pre-treatment),"0.2035 % (w/w, VS)"
+Lipid_pct_VS,"% (w/w, VS)","lipid content, monthly mean","Fig. 1(c) bar, left axis",raw food waste as collected (before pre-treatment),"0.2035 % (w/w, VS)"
+CN_gCOD_per_gTKN,g COD/g TKN,"carbon/nitrogen ratio (C as COD, N as TKN), monthly mean","Fig. 1(c) marker, right axis",raw food waste as collected (before pre-treatment),0.122 g COD/g TKN
+GHV_kcal_per_g_wet,kcal/g (wet),"gross heat value, wet weight basis, monthly mean","Fig. 1(d) marker, left axis",raw food waste as collected (before pre-treatment),0.003257 kcal/g (wet)
+pH,-,"pH, monthly mean","Fig. 1(e) marker, left axis",raw food waste as collected (before pre-treatment),0.006098 -
+TVFAs_g_per_L,g/L,"total volatile fatty acids, monthly mean","Fig. 1(f) bar, left axis",raw food waste as collected (before pre-treatment),0.02034 g/L
+TAN_g_per_L,g/L,"total ammonia nitrogen (as N; g N/L in the final report), monthly mean","Fig. 1(f) marker, right axis",raw food waste as collected (before pre-treatment),0.002034 g/L
+BMP_COD_mLCH4_per_gCOD,mL CH4/g COD,"ultimate methane yield, COD basis (modified Gompertz); one BMP sample per month, none in October",Table 2 (transcribed),,as printed
+BMP_VS_mLCH4_per_gVS,mL CH4/g VS,"ultimate methane yield, VS basis (calculated in the paper from the COD basis); one BMP sample per month, none in October",Table 2 (transcribed),,as printed
+Rm_mLCH4_per_gCOD_per_d,mL CH4/g COD/d,"maximum methane production rate; one BMP sample per month, none in October",Table 2 (transcribed),,as printed
+R2,-,"fit of the modified Gompertz model; one BMP sample per month, none in October",Table 2 (transcribed),,as printed
+notes,-,points measured with reduced precision,,,

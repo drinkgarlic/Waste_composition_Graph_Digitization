@@ -1,0 +1,119 @@
+group,id,item,paper,digitized,difference,tolerance,status,note
+A,A-al,"Fig. 1(a) left axis: 9 ticks, 60-100.0 %",linear,max tick residual 0.69 px,0.69,1.0,PASS,0.08142 % per px
+A,A-ar,"Fig. 1(a) right axis: 31 ticks, 0-300.0 g/L",linear,max tick residual 1.00 px,1.0,1.0,PASS,0.611 g/L per px
+A,A-bl,"Fig. 1(b) left axis: 19 ticks, 0-450.0 g/L",linear,max tick residual 0.69 px,0.69,1.0,PASS,0.9164 g/L per px
+A,A-cl,"Fig. 1(c) left axis: 11 ticks, 0-100.0 % VS",linear,max tick residual 0.78 px,0.78,1.0,PASS,0.2035 % VS per px
+A,A-cr,"Fig. 1(c) right axis: 13 ticks, 0-60.0 g COD/g TKN",linear,max tick residual 0.60 px,0.6,1.0,PASS,0.122 g COD/g TKN per px
+A,A-dl,"Fig. 1(d) left axis: 5 ticks, 0-1.6 kcal/g wet FW",linear,max tick residual 0.56 px,0.56,1.0,PASS,0.003257 kcal/g wet FW per px
+A,A-el,"Fig. 1(e) left axis: 7 ticks, 3-6.0 -",linear,max tick residual 0.02 px,0.02,1.0,PASS,0.006098 - per px
+A,A-fl,"Fig. 1(f) left axis: 21 ticks, 0-10.0 g/L",linear,max tick residual 0.90 px,0.9,1.0,PASS,0.02034 g/L per px
+A,A-fr,"Fig. 1(f) right axis: 11 ticks, 0-1.0 g/L",linear,max tick residual 0.98 px,0.98,1.0,PASS,0.002034 g/L per px
+A,A-ax,Fig. 1(a) month slots vs. category ticks,12 equal slots,"12/13 ticks found, max deviation 1.4 px",1.4,3.0,PASS,months are read +-5 px around the slot centre; a dashed season line hides the missing tick
+A,A-bx,Fig. 1(b) month slots vs. category ticks,12 equal slots,"13/13 ticks found, max deviation 0.8 px",0.8,3.0,PASS,months are read +-5 px around the slot centre
+A,A-cx,Fig. 1(c) month slots vs. category ticks,12 equal slots,"13/13 ticks found, max deviation 2.7 px",2.7,3.0,PASS,months are read +-5 px around the slot centre
+A,A-dx,Fig. 1(d) month slots vs. category ticks,12 equal slots,"13/13 ticks found, max deviation 1.4 px",1.4,3.0,PASS,months are read +-5 px around the slot centre
+A,A-ex,Fig. 1(e) month slots vs. category ticks,12 equal slots,"13/13 ticks found, max deviation 1.4 px",1.4,3.0,PASS,months are read +-5 px around the slot centre
+A,A-fx,Fig. 1(f) month slots vs. category ticks,12 equal slots,"13/13 ticks found, max deviation 2.2 px",2.2,3.0,PASS,months are read +-5 px around the slot centre
+B,B-MC,MC markers: template match,>= 0.60,min 0.70 (May),0.7,0.6,PASS,
+B,B-SCOD,SCOD markers: template match,>= 0.60,min 0.65 (Sep),0.65,0.6,PASS,
+B,B-CN,CN markers: template match,>= 0.60,min 0.63 (May),0.63,0.6,PASS,
+B,B-GHV,GHV markers: template match,>= 0.60,min 0.74 (Jan),0.74,0.6,PASS,
+B,B-pH,pH markers: template match,>= 0.60,min 0.69 (Mar),0.69,0.6,PASS,
+B,B-TAN,TAN markers: template match,>= 0.60,min 0.74 (Jan),0.74,0.6,PASS,
+D,T1-01,pH mean of the 20 samples,4.82,4.813,-0.007,0.03,PASS,20 samples (months weighted by samples taken)
+D,T1-02,MC mean of the 20 samples,80.68,80.631,-0.049,0.4,PASS,20 samples (months weighted by samples taken)
+D,T1-03,TS mean of the 20 samples,193.73,193.645,-0.085,3.0,PASS,20 samples (months weighted by samples taken)
+D,T1-04,VS mean of the 20 samples,174.48,174.615,0.135,3.0,PASS,20 samples (months weighted by samples taken)
+D,T1-05,COD mean of the 20 samples,275.48,275.38,-0.1,4.5,PASS,20 samples (months weighted by samples taken)
+D,T1-06,SCOD mean of the 20 samples,125.66,125.705,0.045,4.5,PASS,20 samples (months weighted by samples taken)
+D,T1-07,TVFAs mean of the 20 samples,3.67,3.669,-0.001,0.1,PASS,20 samples (months weighted by samples taken)
+D,T1-08,Carbohydrate mean of the 20 samples,41.87,40.749,-1.121,1.0,FAIL,"20 samples (months weighted by samples taken); every other carbohydrate check (text values for Jan, Feb, Jun-Jul, Nov and the cluster means) agrees within 0.2 % VS, so a uniform reading error of this size is unlikely"
+D,T1-09,Protein mean of the 20 samples,33.59,33.412,-0.178,1.0,PASS,20 samples (months weighted by samples taken)
+D,T1-10,Lipid mean of the 20 samples,14.34,14.296,-0.044,1.0,PASS,20 samples (months weighted by samples taken)
+D,T1-11,CN mean of the 20 samples,30.4,30.426,0.026,0.6,PASS,20 samples (months weighted by samples taken)
+D,T1-12,GHV mean of the 20 samples,0.96,0.956,-0.004,0.016,PASS,20 samples (months weighted by samples taken)
+C,S-01,MC Sep,84.14,84.16,0.02,0.4,PASS,MC의 경우 9월에 가장 높은 84.14%를 보였으며
+C,S-02,MC Nov,78.38,78.33,-0.05,0.4,PASS,11월부터 이듬해 6월까지 78.38%에서 81.23%까지 증가한 후
+C,S-03,MC Jun,81.23,81.1,-0.13,0.4,PASS,11월부터 이듬해 6월까지 78.38%에서 81.23%까지 증가한 후
+C,S-04,MC Aug,76.66,76.59,-0.07,0.4,PASS,여름인 6 ~ 8월에 76.66%로 감소 후
+C,S-05,Carbohydrate Jan,26.82,26.8,-0.02,1.0,PASS,1월부터 6월까지 약 26.82%에서 57.67%로 상승
+C,S-06,Carbohydrate Jun/Jul within 57.54-57.67,57.54-57.67,57.63-57.64,0.0,1.0,PASS,6 ~ 7월 ... 탄수화물의 농도가 57.54 ~ 57.67%
+C,S-07,Carbohydrate Jul/Sep/Oct/Nov within 47.63-57.67,47.63-57.67,47.55-57.64,0.08,1.0,PASS,"8월의 일시적 감소를 제외하고, 7 ~ 11월까지 47.63 ~ 57.67% 범위를 유지"
+C,S-08,Carbohydrate Feb,15.57,15.46,-0.11,1.0,PASS,겨울(~ 2월)까지 다시 15.57%까지 감소
+C,S-09,Protein Apr,61.12,61.08,-0.04,1.0,PASS,"4, 5월에 각각 높은 값 61.12%, 51.49%"
+C,S-10,Protein May,51.49,51.65,0.16,1.0,PASS,"4, 5월에 각각 높은 값 61.12%, 51.49%"
+C,S-11,Protein Jan/Feb/Mar/Jun/Jul/Aug/Sep/Oct/Nov/Dec within 19.37-40.86,19.37-40.86,19.24-40.96,0.13,1.0,PASS,이후 기간에서는 19.37~40.86% 의 범위
+C,S-12,Lipid Feb,19.28,19.25,-0.03,1.0,PASS,"2, 5, 7월 ... 19.28, 18.96, 21.87%"
+C,S-13,Lipid May,18.96,18.95,-0.01,1.0,PASS,"2, 5, 7월 ... 19.28, 18.96, 21.87%"
+C,S-14,Lipid Jul,21.87,21.77,-0.1,1.0,PASS,"2, 5, 7월 ... 19.28, 18.96, 21.87%"
+C,S-15,Lipid Nov,10.1,10.16,0.06,1.0,PASS,11월에서 최솟값인 10.10%
+C,S-16,CN Jun/Jul/Oct/Nov/Dec within 32.17-38.66,32.17-38.66,32.14-38.73,0.07,0.6,PASS,"6, 7, 10, 11, 12월의 경우 최댓값 범위를 초과하는 32.17 ~ 38.66"
+C,S-17,CN Jan/Feb/Mar/Apr/May/Aug/Sep within 10.0-30.0,10.0-30.0,20.23-28.73,0.0,0.6,PASS,"C/N범위를 10 ~ 30 ... 6, 7, 10, 11, 12월의 경우 최댓값 범위를 초과"
+C,S-18,pH Jul,4.25,4.24,-0.01,0.03,PASS,"7 ~ 8월에서 최젓값인 4.25, 4.20"
+C,S-19,pH Aug,4.2,4.2,0.0,0.03,PASS,"7 ~ 8월에서 최젓값인 4.25, 4.20"
+E,M-01,TS mean of Jan/Feb/Nov/Dec,211.68,211.525,-0.155,3.0,PASS,sample-weighted 211; plain mean of months 211.5 | best: plain mean of months (Jan/Feb/Nov/Dec)
+E,M-02,VS mean of Jan/Feb/Nov/Dec,190.96,190.95,-0.01,3.0,PASS,sample-weighted 190.7; plain mean of months 191 | best: plain mean of months (Jan/Feb/Nov/Dec)
+E,M-03,TS mean of Sep/Oct,147.08,147.1,0.02,3.0,PASS,sample-weighted 147.1; plain mean of months 147.1 | best: sample-weighted (Sep/Oct)
+E,M-04,VS mean of Sep/Oct,135.99,136.25,0.26,3.0,PASS,sample-weighted 136.2; plain mean of months 136.2 | best: sample-weighted (Sep/Oct)
+E,M-05,SCOD mean of Sep/Oct/Nov/Dec/Jan/Feb/Mar/Apr/May,108.31,108.3,-0.01,4.5,PASS,sample-weighted 109.6; plain mean of months 108.3 | best: plain mean of months (Sep/Oct/Nov/Dec/Jan/Feb/Mar/Apr/May)
+E,M-06,SCOD mean of Jun/Jul/Aug,189.43,189.667,0.237,4.5,PASS,sample-weighted 190.1; plain mean of months 189.7 | best: plain mean of months (Jun/Jul/Aug)
+E,M-07,pH mean of Jan/Feb/Nov/Dec,5.06,5.066,0.006,0.03,PASS,sample-weighted 5.066; plain mean of months 5.115 | best: sample-weighted (Jan/Feb/Nov/Dec)
+E,M-08,TAN mean of Jan/Feb/Nov/Dec,0.47,0.464,-0.006,0.01,PASS,sample-weighted 0.4639; plain mean of months 0.4893 | best: sample-weighted (Jan/Feb/Nov/Dec)
+E,M-09,TAN mean of Jun/Jul/Aug,0.56,0.612,0.052,0.01,FAIL,sample-weighted 0.6318; plain mean of months 0.6117 | best: plain mean of months (Jun/Jul/Aug)
+E,M-10,COD mean of May/Jun/Jul/Aug/Sep/Oct,229.86,229.82,-0.04,4.5,PASS,sample-weighted 239.4; plain mean of months 244.4; plain mean of months without May 229.8 | best: plain mean of months without May (Jun/Jul/Aug/Sep/Oct) | 229.86 is also the June BMP value of Table 2
+E,M-11,COD mean of Nov/Dec/Jan/Feb/Mar/Apr,318.1,318.033,-0.067,4.5,PASS,sample-weighted 311.3; plain mean of months 318 | best: plain mean of months (Nov/Dec/Jan/Feb/Mar/Apr)
+E,M-12,SCOD mean of May/Jun/Jul/Aug/Sep/Oct,170.06,169.26,-0.8,4.5,PASS,sample-weighted 150.9; plain mean of months 157.2; plain mean of months without May 169.3 | best: plain mean of months without May (Jun/Jul/Aug/Sep/Oct)
+E,M-13,SCOD mean of Nov/Dec/Jan/Feb/Mar/Apr,100.62,100.55,-0.07,4.5,PASS,sample-weighted 100.5; plain mean of months 100.1 | best: sample-weighted (Nov/Dec/Jan/Feb/Mar/Apr)
+E,M-14,Carbohydrate mean of May/Jun/Jul/Aug/Sep/Oct,50.08,50.14,0.06,1.0,PASS,sample-weighted 47.62; plain mean of months 46.83; plain mean of months without May 50.14 | best: plain mean of months without May (Jun/Jul/Aug/Sep/Oct)
+E,M-15,Carbohydrate mean of Nov/Dec/Jan/Feb/Mar/Apr,31.39,31.358,-0.032,1.0,PASS,sample-weighted 33.87; plain mean of months 31.36 | best: plain mean of months (Nov/Dec/Jan/Feb/Mar/Apr)
+E,M-16,Protein mean of May/Jun/Jul/Aug/Sep/Oct,26.76,26.702,-0.058,1.0,PASS,sample-weighted 31.53; plain mean of months 30.86; plain mean of months without May 26.7 | best: plain mean of months without May (Jun/Jul/Aug/Sep/Oct)
+E,M-17,Protein mean of Nov/Dec/Jan/Feb/Mar/Apr,37.93,37.913,-0.017,1.0,PASS,sample-weighted 35.29; plain mean of months 37.91 | best: plain mean of months (Nov/Dec/Jan/Feb/Mar/Apr)
+E,M-18,Lipid mean of May/Jun/Jul/Aug/Sep/Oct,14.91,14.926,0.016,1.0,PASS,sample-weighted 15.34; plain mean of months 15.6; plain mean of months without May 14.93 | best: plain mean of months without May (Jun/Jul/Aug/Sep/Oct)
+E,M-19,Lipid mean of Nov/Dec/Jan/Feb/Mar/Apr,13.74,13.758,0.018,1.0,PASS,sample-weighted 13.26; plain mean of months 13.76 | best: plain mean of months (Nov/Dec/Jan/Feb/Mar/Apr)
+F,R-01,SCOD/COD Jun/Jul/Aug,61.9-81.9 %,61.8-81.9 %,0.08,1.0,PASS,SCOD/COD비율은 여름철 61.9 ~ 81.9%
+F,R-02,SCOD/COD Sep/Oct,74.1-76.7 %,74.5-76.6 %,0.0,1.0,PASS,가을철 74.1 ~ 76.7%
+F,R-03,SCOD/COD Nov/Dec/Jan/Feb/Mar/Apr/May,24.8-41.5 %,24.8-41.4 %,0.0,1.0,PASS,겨울 ~ 봄 24.8 ~ 41.5%
+C,Q-01,TVFAs winter mean > summer mean,winter > summer,5.06 vs 3.50,1.56,0.0,PASS,"여름철 TVFAs의 축적은 확인되지 않았으며, 오히려 pH가 높은 겨울철에 더 높은 경향"
+H,T2-01,Table 2 BMP_COD_mLCH4_per_gCOD Avg.,259.97,259.968,-0.002,0.01,PASS,n = 11 months
+H,T2-02,Table 2 BMP_COD_mLCH4_per_gCOD Stdev.,12.96,12.965,0.005,0.01,PASS,n = 11 months
+H,T2-03,Table 2 BMP_VS_mLCH4_per_gVS Avg.,433.21,433.207,-0.003,0.01,PASS,n = 11 months
+H,T2-04,Table 2 BMP_VS_mLCH4_per_gVS Stdev.,94.99,94.993,0.003,0.01,PASS,n = 11 months
+H,T2-05,Table 2 Rm_mLCH4_per_gCOD_per_d Avg.,79.64,79.643,0.003,0.01,PASS,n = 11 months
+H,T2-06,Table 2 Rm_mLCH4_per_gCOD_per_d Stdev.,20.75,20.747,-0.003,0.01,PASS,n = 11 months
+G,G-1,"VS <= TS, every month",VS/TS <= 1,0.840-0.950,-0.05,0.0,PASS,
+G,G-2,"SCOD <= COD, every month",SCOD/COD <= 1,0.248-0.819,-0.181,0.0,PASS,
+G,G-3,"carbohydrate + protein + lipid <= 100 % VS, every month",<= 100,72.9-100.9 (May),0.86,3.0,PASS,"the three are measured separately (phenol-sulfuric, TKN, Bligh-Dyer), so the sum is not forced to 100; with the paper's own May values (protein 51.49, lipid 18.96) the May sum is already 100.7"
+I,I-0,final report Appendix III monthly table = simulator workbook (10 shared columns),identical,max |diff| 0,0.0,0.0,PASS,so every comparison below applies to both
+I,I-BMP,final report BMP and Rm columns vs. Table 2,identical,max |diff| 0 (11 months),0.0,0.0,PASS,October in the report is the mean of September and November (marked *); the paper has no October test
+I,I-TS,TS: this digitization vs. earlier values,earlier values,"mean diff +1.48, max |diff| 2.5 (Jan)",2.5,3.0,PASS,
+I,I-VS,VS: this digitization vs. earlier values,earlier values,"mean diff +1.99, max |diff| 6.1 (Jun)",6.1,3.0,DIFFERS,"beyond tolerance: Jan 184.0 -> 187.2, Jun 156.6 -> 162.7"
+I,I-TVFAs,TVFAs: this digitization vs. earlier values,earlier values,"mean diff +0.0408, max |diff| 0.06 (Mar)",0.06,0.1,PASS,
+I,I-TAN,TAN: this digitization vs. earlier values,earlier values,"mean diff +0.000167, max |diff| 0.002 (Jan)",0.002,0.01,PASS,
+I,I-pH,pH: this digitization vs. earlier values,earlier values,"mean diff -0.00167, max |diff| 0.01 (Jul)",0.01,0.03,PASS,
+I,I-Carbohydrate,Carbohydrate: this digitization vs. earlier values,earlier values,"mean diff +0.02, max |diff| 0.13 (Mar)",0.13,1.0,PASS,
+I,I-Protein,Protein: this digitization vs. earlier values,earlier values,"mean diff +0.0425, max |diff| 0.25 (Aug)",0.25,1.0,PASS,
+I,I-Lipid,Lipid: this digitization vs. earlier values,earlier values,"mean diff +0.0267, max |diff| 0.16 (Jul)",0.16,1.0,PASS,
+I,I-COD,COD: this digitization vs. earlier values,earlier values,"mean diff +1.83, max |diff| 2.3 (Feb)",2.3,4.5,PASS,
+I,I-SCOD,SCOD: this digitization vs. earlier values,earlier values,"mean diff +0.15, max |diff| 1 (May)",1.0,4.5,PASS,
+J,J-0,report seasonal table rebuilt from the report monthly table,same rule,plain mean of the months; ratios as mean of monthly ratios; BMP without the October estimate,1.0,1.0,PASS,difference in units of the printed rounding; <= 1 means every cell is reproduced
+J,J-M-01,TS winter: report table vs. paper text,211.68,209.9,-1.78,3.0,PASS,rebuilt from this dataset: 211.5 (diff -0.155)
+J,J-M-02,VS winter: report table vs. paper text,190.96,189.0,-1.96,3.0,PASS,rebuilt from this dataset: 190.9 (diff -0.01)
+J,J-M-03,TS fall: report table vs. paper text,147.08,145.9,-1.18,3.0,PASS,rebuilt from this dataset: 147.1 (diff +0.02)
+J,J-M-04,VS fall: report table vs. paper text,135.99,134.8,-1.19,3.0,PASS,rebuilt from this dataset: 136.2 (diff +0.26)
+J,J-M-06,SCOD summer: report table vs. paper text,189.43,189.7,0.27,4.5,PASS,rebuilt from this dataset: 189.7 (diff +0.237)
+J,J-M-07,pH winter: report table vs. paper text,5.06,5.12,0.06,0.03,DIFFERS,rebuilt from this dataset: 5.115 (diff +0.055) | the paper's value is the sample-weighted mean (5.07 from this dataset); the report takes the plain mean of the months
+J,J-M-08,TAN winter: report table vs. paper text,0.47,0.49,0.02,0.01,DIFFERS,rebuilt from this dataset: 0.4893 (diff +0.0193) | the paper's value is the sample-weighted mean (0.464 from this dataset); the report takes the plain mean of the months
+J,J-M-09,TAN summer: report table vs. paper text,0.56,0.61,0.05,0.01,DIFFERS,"rebuilt from this dataset: 0.6117 (diff +0.0517) | not reproduced from Fig. 1 by either averaging (see E, M-09)"
+J,J-TS_g_per_L,TS_g_per_L: report seasonal values vs. rebuilt from this dataset,report,max |diff| 1.62,1.625,3.0,PASS,
+J,J-VS_g_per_L,VS_g_per_L: report seasonal values vs. rebuilt from this dataset,report,max |diff| 3,3.0,3.0,PASS,
+J,J-VS_TS_pct,VS_TS_pct: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.971,0.971,1.0,PASS,
+J,J-COD_g_per_L,COD_g_per_L: report seasonal values vs. rebuilt from this dataset,report,max |diff| 1.9,1.9,4.5,PASS,
+J,J-SCOD_g_per_L,SCOD_g_per_L: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.333,0.333,4.5,PASS,
+J,J-SCOD_COD_pct,SCOD_COD_pct: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.782,0.782,1.0,PASS,
+J,J-COD_VS_g_per_g,COD_VS_g_per_g: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.012,0.012,0.02,PASS,
+J,J-pH,pH: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.005,0.005,0.03,PASS,
+J,J-TAN_g_per_L,TAN_g_per_L: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.004,0.004,0.01,PASS,
+J,J-Carbohydrate_pct_VS,Carbohydrate_pct_VS: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.1,0.1,1.0,PASS,
+J,J-Protein_pct_VS,Protein_pct_VS: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.13,0.13,1.0,PASS,
+J,J-Lipid_pct_VS,Lipid_pct_VS: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.087,0.087,1.0,PASS,
+J,J-BMP_VS_mLCH4_per_gVS,BMP_VS_mLCH4_per_gVS: report seasonal values vs. rebuilt from this dataset,report,max |diff| 0.12,0.12,0.5,PASS,

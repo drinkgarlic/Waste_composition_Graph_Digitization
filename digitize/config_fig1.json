@@ -1,0 +1,310 @@
+{
+  "_about": "Digitization settings for Fig. 1 of Park, Jannat & Hwang (2022), J. Korea Soc. Waste Manag. 39(3):267-279, doi:10.9786/kswm.2022.39.3.267. Pixel coordinates refer to the embedded raster of Fig. 1 (page 6, image 0, 2283 x 2225 px, 400 ppi). Axis lines, tick marks, category positions and bar edges are detected by the script; only the items below are given by hand.",
+  "source": {
+    "pdf_sha256": "d55c3efea5d1111b9ae85ab55d7da195d26d722fc9b8e708e4f07b8f5182e666",
+    "page_index": 5,
+    "image_index": 0,
+    "image_size": [
+      2283,
+      2225
+    ]
+  },
+  "months": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "ink_max_rgb": 120,
+  "panels": {
+    "a": {
+      "title": "TS, VS and moisture content",
+      "search_box": [
+        0,
+        140,
+        1141,
+        720
+      ],
+      "axes": {
+        "left": {
+          "min": 60,
+          "max": 100,
+          "tick_step": 5,
+          "unit": "%"
+        },
+        "right": {
+          "min": 0,
+          "max": 300,
+          "tick_step": 10,
+          "unit": "g/L"
+        }
+      },
+      "legend_box": [
+        440,
+        150,
+        950,
+        190
+      ],
+      "bars": [
+        {
+          "var": "TS",
+          "axis": "right",
+          "rgb": [
+            38,
+            131,
+            198
+          ]
+        },
+        {
+          "var": "VS",
+          "axis": "right",
+          "rgb": [
+            254,
+            87,
+            87
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "var": "MC",
+          "axis": "left",
+          "shape": "triangle",
+          "template_month": "Feb"
+        }
+      ]
+    },
+    "b": {
+      "title": "COD and SCOD",
+      "search_box": [
+        1141,
+        140,
+        2283,
+        720
+      ],
+      "axes": {
+        "left": {
+          "min": 0,
+          "max": 450,
+          "tick_step": 25,
+          "unit": "g/L"
+        }
+      },
+      "legend_box": [
+        1810,
+        150,
+        2090,
+        190
+      ],
+      "bars": [
+        {
+          "var": "COD",
+          "axis": "left",
+          "rgb": [
+            250,
+            175,
+            0
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "var": "SCOD",
+          "axis": "left",
+          "shape": "diamond",
+          "template_month": "Feb"
+        }
+      ]
+    },
+    "c": {
+      "title": "Organic composition and C/N ratio",
+      "search_box": [
+        0,
+        860,
+        1141,
+        1440
+      ],
+      "axes": {
+        "left": {
+          "min": 0,
+          "max": 100,
+          "tick_step": 10,
+          "unit": "% VS"
+        },
+        "right": {
+          "min": 0,
+          "max": 60,
+          "tick_step": 5,
+          "unit": "g COD/g TKN"
+        }
+      },
+      "legend_box": [
+        200,
+        880,
+        950,
+        915
+      ],
+      "bars": [
+        {
+          "var": "Carbohydrate",
+          "axis": "left",
+          "rgb": [
+            250,
+            175,
+            0
+          ]
+        },
+        {
+          "var": "Protein",
+          "axis": "left",
+          "rgb": [
+            95,
+            95,
+            88
+          ],
+          "tol": 25,
+          "achromatic": true,
+          "ink_check_max_rgb": 60,
+          "see_through_markers": true,
+          "_why": "grey bar: coverage from darkness; C/N markers drawn on top are crossed, not taken as the bar top"
+        },
+        {
+          "var": "Lipid",
+          "axis": "left",
+          "rgb": [
+            200,
+            10,
+            80
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "var": "CN",
+          "axis": "right",
+          "shape": "diamond",
+          "template_month": "Jan",
+          "occluder": {
+            "rgb": [
+              95,
+              95,
+              88
+            ],
+            "core_max_rgb": 60,
+            "_why": "protein bars are drawn in an ink-like grey; where a marker sits on one, only its darkest outline pixels are kept"
+          }
+        }
+      ]
+    },
+    "d": {
+      "title": "Gross heat value",
+      "search_box": [
+        1141,
+        860,
+        2283,
+        1440
+      ],
+      "axes": {
+        "left": {
+          "min": 0,
+          "max": 1.6,
+          "tick_step": 0.4,
+          "unit": "kcal/g wet FW"
+        }
+      },
+      "legend_box": null,
+      "bars": [],
+      "markers": [
+        {
+          "var": "GHV",
+          "axis": "left",
+          "shape": "square",
+          "template_month": "Feb"
+        }
+      ]
+    },
+    "e": {
+      "title": "pH",
+      "search_box": [
+        0,
+        1578,
+        1141,
+        2225
+      ],
+      "axes": {
+        "left": {
+          "min": 3.0,
+          "max": 6.0,
+          "tick_step": 0.5,
+          "unit": "-"
+        }
+      },
+      "legend_box": null,
+      "bars": [],
+      "markers": [
+        {
+          "var": "pH",
+          "axis": "left",
+          "shape": "circle",
+          "template_month": "Feb"
+        }
+      ]
+    },
+    "f": {
+      "title": "TVFAs and TAN",
+      "search_box": [
+        1141,
+        1578,
+        2283,
+        2225
+      ],
+      "axes": {
+        "left": {
+          "min": 0,
+          "max": 10,
+          "tick_step": 0.5,
+          "unit": "g/L"
+        },
+        "right": {
+          "min": 0,
+          "max": 1.0,
+          "tick_step": 0.1,
+          "unit": "g/L"
+        }
+      },
+      "legend_box": [
+        1800,
+        1595,
+        2080,
+        1630
+      ],
+      "bars": [
+        {
+          "var": "TVFAs",
+          "axis": "left",
+          "rgb": [
+            250,
+            175,
+            0
+          ]
+        }
+      ],
+      "markers": [
+        {
+          "var": "TAN",
+          "axis": "right",
+          "shape": "cross",
+          "template_month": "Feb"
+        }
+      ]
+    }
+  }
+}

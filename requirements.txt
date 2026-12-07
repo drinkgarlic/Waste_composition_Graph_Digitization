@@ -1,0 +1,6 @@
+numpy>=1.24
+pandas>=2.0
+pillow>=10.0
+scipy>=1.10
+pypdf>=4.0
+matplotlib>=3.7
