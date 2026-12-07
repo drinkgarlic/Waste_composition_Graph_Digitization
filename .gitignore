@@ -1,0 +1,7 @@
+# the paper itself is not redistributed: put your own copy here (see source/README.md)
+source/*.pdf
+# overlay of the detected points on the published figure (made locally with --overlay)
+qa/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,4 +1,4 @@
-# Table 1 (표1_논문데이터) of pohang_fw_yaml_monthly.xlsx in drinkgarlic/pyadm1ode-based-pohang-food-waste-anaerobic-digestion-simulator (commit 8eafab8): the earlier digitization used as simulator input
+# Table 1 (표1_논문데이터) of pohang_fw_yaml_monthly.xlsx in drinkgarlic/PyADM1ODE-based-Pohang-Food-Waste-Anaerobic-Digestion-Simulator: the earlier digitization used as simulator input
 month,TS_g_per_L,VS_g_per_L,TVFAs_g_per_L,TAN_g_per_L,pH,Carbohydrate_pct_VS,Protein_pct_VS,Lipid_pct_VS,COD_g_per_L,SCOD_g_per_L
 Jan,204.2,184,6.11,0.464,5.28,26.89,35.23,10.84,314.5,89.3
 Feb,213.6,190.7,3.38,0.668,5.46,15.51,40.92,19.17,380.4,94.8
